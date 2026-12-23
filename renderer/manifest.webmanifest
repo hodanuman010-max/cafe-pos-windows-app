@@ -1,0 +1,19 @@
+{
+  "name": "Café Good Samaritans POS",
+  "short_name": "Good Samaritans POS",
+  "description": "Café Good Samaritans Table & POS System with 1+ year sales, KOT, and thermal receipt printing.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f4ef",
+  "theme_color": "#3f6048",
+  "icons": [
+    {
+      "src": "/good-samaritans-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
