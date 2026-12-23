@@ -14,7 +14,21 @@ Standalone offline-first Desktop POS application for Windows, built with Electro
 
 ---
 
+## Live Web Edition & Interactive Studio
+
+Open [`index.html`](./index.html) directly in any browser (or via GitHub Pages) to run the full standalone POS showcase without installing anything:
+
+- **White-Label Studio (`Customize POS`):** Live-edit Café Name, Tagline, Address, Merchant UPI ID, Tax Rate, Custom Logo, 4 Visual Themes (Espresso Cream, Matcha Botanical, Terracotta Roastery, Midnight Bistro), Feature Toggles, and 1-click **Load Demo Café Rush**.
+- **Dynamic Offline UPI QR Codes:** Pure-JS ISO-18004 QR generator embedded directly into Checkout and Thermal Receipts.
+- **Split Payment & Equal Guest Split:** Mix Cash + UPI + Card on one bill or divide totals evenly per guest (`÷2 / ÷3 / ÷4`).
+- **Smart Order Pairings & Guest Loyalty:** Contextual 1-tap upsell suggestions inside the order drawer plus VIP/repeat-visit badges.
+- **WhatsApp Digital Receipt Share & Shift Cash Reconciliation:** Instant itemized WhatsApp bills, hourly peak-rush analytics chart, and shift cash drawer close calculator.
+- **Settle With or Without Printing:** Toggle paperless settlements alongside browser/thermal printing and optional 4-digit Staff PIN Lock.
+
+---
+
 ## Project Structure
+- `index.html` — Standalone Web Edition & Live Feature Studio (GitHub Pages ready).
 - `electron/main.js` — Electron desktop shell, backend startup, native printer lookup, and silent fallback HTML printing.
 - `backend/server.js` — Local HTTP API server (`/api/state`, `/api/print`, `/api/print/status`, `/api/auth/status`).
 - `backend/db.js` — Embedded SQLite persistence (`sql.js`) + daily backups.
